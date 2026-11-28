@@ -38,6 +38,16 @@ npm run build
 npm run graphql:codegen
 ```
 
+The sample page shows a counter and the film list fetched with TanStack Query:
+
+<img src="images/top.png" width="832" alt="Sample page with the Vite and React logos, a counter button, and the All Films list">
+
+In development, the React Query Devtools panel shows the `allFilms` query and its cached data:
+
+<img src="images/devtools.png" width="832" alt="React Query Devtools panel with the allFilms query and its data explorer">
+
+The screenshots use the light color scheme and made-up film data.
+
 ## Status
 
 This project is a work in progress. The patterns described above represent the target architecture, but the implementation is still evolving. An alternative approach using normalized caching with urql is also under consideration.
