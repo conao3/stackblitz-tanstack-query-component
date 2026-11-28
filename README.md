@@ -1,4 +1,12 @@
-# stackblitz-tanstack-query-component
+<p align="center"><img src="docs/assets/banner.png" alt="stackblitz-tanstack-query-component: Reusable React components with their own data, using TanStack Query and GraphQL" width="880"></p>
+
+<p align="center"><strong>Reusable React components with their own data, using TanStack Query and GraphQL</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/stackblitz-tanstack-query-component/stargazers"><img src="https://img.shields.io/github/stars/conao3/stackblitz-tanstack-query-component?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#overview">Overview</a> | <a href="#tech-stack">Tech Stack</a> | <a href="#getting-started">Getting Started</a> | <a href="#status">Status</a> | <a href="#license">License</a></p>
+
+<h1>stackblitz-tanstack-query-component</h1>
 
 A proof-of-concept repository exploring component architecture patterns with React, TanStack Query, and GraphQL.
 
