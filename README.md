@@ -25,11 +25,11 @@ npm run build             # Create a production build with Vite
 
 Main component view:
 
-[images/top.png]
+![Top](images/top.png)
 
 TanStack Query Devtools inspecting cached queries:
 
-[images/devtools.png]
+![Devtools](images/devtools.png)
 
 ## Capabilities
 
